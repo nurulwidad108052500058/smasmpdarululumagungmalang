@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti URL domain berikut dengan domain resmi sekolah saat website sudah di-hosting:
+Sitemap: https://darululumagungmalang.sch.id/sitemap.xml
